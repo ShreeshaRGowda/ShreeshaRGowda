@@ -79,23 +79,23 @@ Node.js, MongoDB, Express
 </tr>
 <tr>
 <td>AI-Assisted Enterprise Support Knowledge Automation</td>
-<td>Python automation pipeline that converts closed Bosch ESM/ServiceNow support tickets and multi-format attachments into evidence-based Confluence (Docupedia) knowledge-base articles, using dual-agent drafting and review with anti-hallucination and duplicate-prevention safeguards. Verified with a 76-test offline suite and live dry-run/single-ticket testing.</td>
+<td>Automates converting closed ESM/ServiceNow tickets and attachments into evidence-based Docupedia knowledge-base articles using a dual-agent AI review workflow.</td>
 <td>
-Python, OpenAI-Compatible LLM API, Selenium, REST APIs, openpyxl, OCR, unittest
+Python, LLM API, Selenium, REST APIs
 </td>
 </tr>
 <tr>
 <td>S/4 Support Operations &amp; Performance Dashboard</td>
-<td>Co-managed and used the S/4 Run and Support Power BI Dashboard to track 15+ operational dashboards and 65+ daily KPIs, monitor SLA metrics such as MTTA, MTTR and technical downtime, and provide operational status updates.</td>
+<td>Power BI dashboard for tracking S/4 support KPIs, SLA metrics and operational performance.</td>
 <td>
-Power BI Service, SQL Database Integrations, KPI &amp; SLA Analytics
+Power BI, SQL
 </td>
 </tr>
 <tr>
 <td>S/4HANA Support Handover &amp; Entity Readiness Automation</td>
-<td>Resume-listed as a conditional project: timezone-aware extraction of QG5 residue, issue/incident and request-fulfillment tickets into structured Excel/CSV reports, with standardized categorization and audit-friendly run logs. Include this entry only if you personally contributed to this work.</td>
+<td>Automates extraction and categorization of S/4HANA support tickets into structured Excel/CSV reports for handover and entity readiness tracking.</td>
 <td>
-Python, Excel (openpyxl), ServiceNow/ESM REST API, Power BI, Docupedia
+Python, Excel, ServiceNow/ESM REST API
 </td>
 </tr>
 </table>
@@ -112,7 +112,7 @@ Python, Excel (openpyxl), ServiceNow/ESM REST API, Power BI, Docupedia
 <img align="center" src="https://skillicons.dev/icons?i=gmail" height="40" />
 </a>
    
-<a href="https://shreesha.tech/" target="_blank">
+<a href="https://shreeshanr06.netlify.app" target="_blank">
 <img align="center" src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" />
 </a>
 </p>
